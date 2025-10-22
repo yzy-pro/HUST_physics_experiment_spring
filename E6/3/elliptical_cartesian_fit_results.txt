@@ -1,0 +1,26 @@
+======================================================================
+Elliptical Polarization - Cartesian Fitting Results
+======================================================================
+
+Model:
+  I = A^2 * (cos^2(phi)*cos^2(theta) + sin^2(phi)*sin^2(theta))
+  theta = 30 degrees (fixed)
+
+Fitted Parameter:
+  A = 17.738168 ± 0.057135
+
+Goodness of Fit:
+  R^2 = 0.986079
+
+Theoretical Extrema (with fitted A):
+  I_max = 235.98 uW  (at phi = 0/180 deg)
+  I_min = 78.66 uW  (at phi = 90/270 deg)
+
+Experimental Extrema:
+  I_max = 244.12 uW
+  I_min = 81.80 uW
+
+Relative Errors:
+  I_max: 3.33%
+  I_min: 3.84%
+======================================================================

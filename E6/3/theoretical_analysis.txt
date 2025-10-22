@@ -1,0 +1,22 @@
+======================================================================
+Elliptical Polarization Analysis Results
+======================================================================
+
+Experimental Data:
+  I_max = 244.12 uW
+  I_min = 81.80 uW
+  Ratio = 2.984352
+
+Calculated Parameter:
+  A = 17.7382
+
+Theoretical Values:
+  I_max = 235.98 uW
+  I_min = 78.66 uW
+  Ratio = 3.000000
+
+Relative Errors:
+  I_max: 3.33%
+  I_min: 3.84%
+  Ratio: 0.52%
+======================================================================

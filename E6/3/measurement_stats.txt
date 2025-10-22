@@ -1,0 +1,9 @@
+============================================================
+Elliptical Polarization Measurement Statistics:
+============================================================
+Number of measurements: 36
+Angle range: 0.0 - 350.0 degrees
+Max intensity: 244.12 uW at 180 degrees
+Min intensity: 81.80 uW at 270 degrees
+Intensity ratio (max/min): 2.98
+============================================================
